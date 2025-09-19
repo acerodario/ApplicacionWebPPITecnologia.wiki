@@ -1,8 +1,8 @@
-# 🚀 Guía Completa de Instalación
+#  Guía Completa de Instalación
 
 Esta guía te llevará paso a paso para instalar y configurar el proyecto **AplicacionWebPPITecnologia** en tu máquina local.
 
-## 📋 Requisitos del Sistema
+##  Requisitos del Sistema
 
 Antes de comenzar, asegúrate de tener instalado:
 
@@ -31,7 +31,7 @@ git --version
 
 ---
 
-## 📥 Descarga del Proyecto
+##  Descarga del Proyecto
 
 ### **1. Clonar el repositorio:**
 ```bash
@@ -55,14 +55,14 @@ dir  # Debe mostrar manage.py y carpetas del proyecto
 
 ---
 
-## 🖥️ Configuración en VS Code (Desarrollo)
+##  Configuración en VS Code (Desarrollo)
 
 ### **¿Por qué usar VS Code y entorno virtual?**
 Un entorno virtual te permite:
-- ✅ Aislar las dependencias del proyecto
-- ✅ Evitar conflictos con otros proyectos Python
-- ✅ Mantener versiones específicas de librerías
-- ✅ Trabajar cómodamente con terminal integrada
+-  Aislar las dependencias del proyecto
+-  Evitar conflictos con otros proyectos Python
+-  Mantener versiones específicas de librerías
+-  Trabajar cómodamente con terminal integrada
 
 ### **Pasos desde VS Code:**
 
@@ -92,14 +92,14 @@ dir  # Debe mostrar manage.py y carpetas como venv, templates, etc.
 # Ejemplo: (venv) PS C:\Users\USER\Desktop\proyecto>
 ```
 
-### **⚠️ Notas importantes para Windows:**
+### ** Notas importantes para Windows:**
 - **Usar siempre `activate.bat`** en PowerShell para evitar errores de política de ejecución
 - Si `Activate.ps1` falla, usa el archivo `.bat`
 - El entorno debe estar activo antes de instalar dependencias
 
 ---
 
-## 📦 Instalación de Dependencias
+##  Instalación de Dependencias
 
 ### **4. Instalar dependencias del proyecto:**
 
@@ -113,7 +113,7 @@ pip install -r requirements.txt
 pip install django
 ```
 
-### **⚠️ Mensaje común de pip:**
+### ** Mensaje común de pip:**
 - Si pip muestra mensajes sobre instalación en ruta de usuario (warnings), está bien
 - **Importante**: Asegúrate de que el venv esté activado antes de instalar
 - Las dependencias deben ir al entorno virtual, no al sistema
@@ -126,7 +126,7 @@ pip list
 
 ---
 
-## ⚙️ Configuración y Ejecución del Proyecto
+##  Configuración y Ejecución del Proyecto
 
 ### **5. Aplicar migraciones de la base de datos:**
 ```bash
@@ -174,14 +174,14 @@ python manage.py createsuperuser
 **Acceder al panel admin:**
 - http://127.0.0.1:8000/admin/
 
-### **⚠️ Nota importante sobre el servidor:**
+### ** Nota importante sobre el servidor:**
 - El servidor `runserver` es **SOLO para desarrollo**
 - **NO usar en producción**
 - Para detener el servidor: `Ctrl + C` en la terminal
 
 ---
 
-## 🛠️ Comandos Útiles de Django
+##  Comandos Útiles de Django
 
 ### **Gestión del Proyecto:**
 ```bash
@@ -290,7 +290,7 @@ py manage.py runserver
 
 ---
 
-## 📚 Próximos Pasos
+##  Próximos Pasos
 
 Una vez instalado correctamente:
 
@@ -304,7 +304,7 @@ Una vez instalado correctamente:
 
 ---
 
-## 📞 ¿Necesitas Ayuda?
+##  ¿Necesitas Ayuda?
 
 Si tienes problemas con la instalación:
 
