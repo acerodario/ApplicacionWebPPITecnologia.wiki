@@ -1,11 +1,11 @@
-# 🏗️ Scaffolding del Proyecto
+#  Scaffolding del Proyecto
 
 El proyecto fue generado utilizando **Django**, que automáticamente crea una estructura básica de archivos.  
 Sobre esa base, se agregaron carpetas y archivos personalizados para organizar la aplicación.
 
 ---
 
-## 📂 Estructura de Carpetas
+##  Estructura de Carpetas
 
 ```plaintext
 ApplicacionWebPPITecnologia/
