@@ -312,4 +312,4 @@ Si tienes problemas con la instalación:
 2. **Verifica los requisitos** del sistema
 
 
-**¡Ya tienes todo listo para desarrollar! 🎉**
+**¡Ya tienes todo listo para desarrollar! **
